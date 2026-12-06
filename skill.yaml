@@ -1,0 +1,7 @@
+name: ai_novel_workflow
+title: "AI 写小说工作流"
+description: "用 AI 写商业网文的完整工作方法：五步写作法（写、调提示词、打分、去 AI 味、存草稿）+ 文风规范 + 十二项自评打分表 + 去 AI 味清单 + DeepSeek 提示词包 + 投稿须知。实测跑过 53 章、约 13.8 万字都市脑洞长篇。纯方法论，不含小说正文。"
+category: "Writing"
+include_in_prompt: false
+availability:
+  confidential_vm: true
